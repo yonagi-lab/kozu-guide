@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 344" width="900" height="344" role="img" aria-labelledby="title">
+<title id="title">カップを中央の丸に合わせると、保存写真にはガイドが残りません</title>
+<defs>
+  <linearGradient id="wood" x2="1" y2="1"><stop stop-color="#465957"/><stop offset="1" stop-color="#1b302f"/></linearGradient>
+  <radialGradient id="coffee"><stop stop-color="#d59557"/><stop offset=".87" stop-color="#a25c31"/><stop offset="1" stop-color="#733d21"/></radialGradient>
+  <g id="table">
+    <rect width="270" height="270" rx="9" fill="url(#wood)"/>
+    <path d="M0 9Q0 0 9 0H222L0 160Z M0 180L252 0H261Q270 0 270 9V21L0 215Z" fill="#fff8dd" opacity=".12"/>
+  </g>
+  <g id="cup">
+    <ellipse cx="10" cy="13" rx="76" ry="74" fill="#091814" opacity=".32"/>
+    <circle r="74" fill="#e0d8c6" stroke="#fffdf3" stroke-width="2"/>
+    <circle r="62" fill="#cfc5b1"/>
+    <rect x="43" y="-9" width="33" height="18" rx="9" fill="#fffdf3" transform="rotate(24)"/>
+    <circle r="54" fill="#fffdf3"/>
+    <circle r="48" fill="url(#coffee)"/>
+    <path d="M0 31C-7 19-36 10-32-14C-29-28-10-31 0-16C10-31 29-28 32-14C36 10 7 19 0 31" fill="#fff4d9"/>
+    <path d="M-25-11Q-20 5 0 11Q20 5 25-11M-18-17Q-11-3 0-2Q11-3 18-17" fill="none" stroke="#db9d63" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</defs>
+<rect width="900" height="344" fill="#f7f6f0"/>
+<g transform="translate(21 16)">
+  <use xlink:href="#table"/>
+  <use xlink:href="#cup" transform="translate(192 188) scale(.75)"/>
+  <circle cx="135" cy="135" r="81" fill="none" stroke="#deff52" stroke-width="4" stroke-dasharray="9 6"/>
+</g>
+<g transform="translate(315 16)">
+  <use xlink:href="#table"/>
+  <use xlink:href="#cup" x="135" y="135"/>
+  <circle cx="135" cy="135" r="81" fill="none" stroke="#72f5cf" stroke-width="4"/>
+</g>
+<g transform="translate(609 16)">
+  <use xlink:href="#table"/>
+  <use xlink:href="#cup" x="135" y="135"/>
+</g>
+<g font-family="Hiragino Sans, sans-serif" font-size="26" font-weight="600" fill="#183632" text-anchor="middle">
+  <text x="156" y="324">合わせる前</text><text x="450" y="324">位置と大きさ</text><text x="744" y="324">保存した写真</text>
+</g>
+</svg>
